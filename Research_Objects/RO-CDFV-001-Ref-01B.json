@@ -579,12 +579,12 @@
     {
       "path": "Research_Planning/Decision_Log.md",
       "role": "review",
-      "sha256": "37b25a87b7734ffc61aff148d72f59e1d57f5e7966b7f8808b989b37cecc7483"
+      "sha256": "5262c8aa378fe5dcf29a672689a87f7ceb05da92ff65c7b7e6d85b6b905d7ad9"
     },
     {
       "path": "Benchmarks/ANRI-RV-001/run_manifest.json",
       "role": "manifest",
-      "sha256": "ef6609e815d3df3870b88729b4048eaef2464c3bf70c2fa6fb27c24a27237969"
+      "sha256": "c56db8a6bfb5d8198a9048fc6070f15362002e98ad3fa48cb2ed0cc1f1fe33ee"
     },
     {
       "path": "Reviews/RO-CDFV-001-Ref-01B_Independent_Review_Report.md",
